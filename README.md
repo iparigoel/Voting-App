@@ -37,11 +37,13 @@ A backend voting system built using Node.js and MongoDB that allows users to sec
 ```id="z9l3tq"
 Voting-App/
 │── models/         # Database schemas
-     |--candidate.js
-     |--user.js      
+|     |--candidate.js
+|     |--user.js      
 │── Routes/        # API route definitions
-      |--candidateRoutes.js
-      |--userRoutes.js        
+|      |--candidateRoutes.js
+|      |--userRoutes.js
+|--.env
+|--.gitignore      
 │── db.js          # Database connection
 │── jwt.js         # JSONWebToken setup
 │── server.js      # Entry point
